@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@300;500;700&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-neon-pink: #ff00ff;
+  --color-neon-blue: #00f2ff;
+  --color-neon-green: #39ff14;
+  --color-neon-purple: #bc13fe;
+  
+  --shadow-neon-pink: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+  --shadow-neon-blue: 0 0 10px #00f2ff, 0 0 20px #00f2ff;
+  --shadow-neon-green: 0 0 10px #39ff14, 0 0 20px #39ff14;
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-white antialiased overflow-hidden;
+  }
+}
+
+.neon-border-pink { border: 1px solid var(--color-neon-pink); box-shadow: var(--shadow-neon-pink); }
+.neon-border-blue { border: 1px solid var(--color-neon-blue); box-shadow: var(--shadow-neon-blue); }
+.neon-border-green { border: 1px solid var(--color-neon-green); box-shadow: var(--shadow-neon-green); }
+
+.neon-text-pink { color: var(--color-neon-pink); text-shadow: var(--shadow-neon-pink); }
+.neon-text-blue { color: var(--color-neon-blue); text-shadow: var(--shadow-neon-blue); }
+.neon-text-green { color: var(--color-neon-green); text-shadow: var(--shadow-neon-green); }
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
